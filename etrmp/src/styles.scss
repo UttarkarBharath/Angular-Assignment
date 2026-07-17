@@ -1,0 +1,228 @@
+@use '@angular/material' as mat;
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@import './app/core/notifications/notification-theme';
+
+html, body { height: 100%; }
+body { margin: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; background: var(--app-bg, #f5f7fb); color: var(--app-text, #0f172a); }
+
+.mat-mdc-form-field {
+  width: 100%;
+}
+
+.mat-mdc-form-field .mdc-text-field {
+  border-radius: 12px;
+  background: var(--app-surface, #ffffff);
+}
+
+.mat-mdc-form-field .mat-mdc-form-field-flex {
+  min-height: 56px;
+}
+
+.mat-mdc-form-field .mat-mdc-form-field-infix {
+  min-height: 46px;
+  padding-top: 0.25rem;
+}
+
+.mat-mdc-form-field .mdc-floating-label {
+  background: var(--app-surface, transparent);
+  padding: 0 0.35rem;
+  color: var(--app-muted, #64748b);
+}
+
+.theme-dark .mat-mdc-form-field .mdc-floating-label {
+  color: #b0c4de !important;
+}
+
+.mat-mdc-form-field .mat-mdc-input-element,
+.mat-mdc-form-field .mat-mdc-select-value-text,
+.mat-mdc-form-field .mat-mdc-form-field-label {
+  color: var(--app-text, #0f172a);
+}
+
+.theme-dark .mat-mdc-form-field .mat-mdc-input-element,
+.theme-dark .mat-mdc-form-field .mat-mdc-select-value-text,
+.theme-dark .mat-mdc-form-field .mat-mdc-form-field-label {
+  color: #ffffff !important;
+}
+
+.theme-dark .mat-mdc-form-field .mdc-text-field__input::placeholder {
+  color: #8fa3b8 !important;
+}
+
+.mat-mdc-form-field .mdc-notched-outline__leading,
+.mat-mdc-form-field .mdc-notched-outline__notch,
+.mat-mdc-form-field .mdc-notched-outline__trailing {
+  border-color: var(--app-border, #e2e8f0);
+  transition: border-color 0.2s ease;
+}
+
+.mat-mdc-form-field.mat-focused .mdc-notched-outline__leading,
+.mat-mdc-form-field.mat-focused .mdc-notched-outline__notch,
+.mat-mdc-form-field.mat-focused .mdc-notched-outline__trailing {
+  border-color: var(--app-accent, #3f51b5);
+}
+
+.theme-dark .mat-mdc-form-field .mdc-notched-outline__leading,
+.theme-dark .mat-mdc-form-field .mdc-notched-outline__notch,
+.theme-dark .mat-mdc-form-field .mdc-notched-outline__trailing {
+  border-color: #2a3f5f !important;
+}
+
+.theme-dark .mat-mdc-form-field.mat-focused .mdc-notched-outline__leading,
+.theme-dark .mat-mdc-form-field.mat-focused .mdc-notched-outline__notch,
+.theme-dark .mat-mdc-form-field.mat-focused .mdc-notched-outline__trailing {
+  border-color: #8ba4ff !important;
+}
+
+.cdk-overlay-container {
+  z-index: 2000 !important;
+}
+
+.theme-dark mat-label,
+.theme-dark .mat-mdc-form-field-label {
+  color: #ffffff !important;
+}
+
+.theme-dark .mat-mdc-text-field-wrapper {
+  background: var(--app-surface) !important;
+}
+
+.theme-dark .mdc-text-field {
+  background: var(--app-surface) !important;
+}
+
+.cdk-global-overlay-wrapper {
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.user-dialog-backdrop {
+  background: rgba(2, 6, 23, 0.66);
+}
+
+.user-dialog-panel .mat-mdc-dialog-surface,
+.mat-mdc-dialog-container.user-dialog-panel .mat-mdc-dialog-surface {
+  border-radius: 20px;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.24);
+  overflow: hidden;
+  padding: 4px 0;
+  background: var(--app-surface);
+}
+
+.cdk-overlay-pane.user-dialog-panel,
+.mat-mdc-dialog-container.user-dialog-panel,
+.user-dialog-panel.mat-mdc-dialog-container {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  max-width: min(90vw, 640px);
+  width: 100%;
+  margin: 0 !important;
+}
+
+:root {
+  color-scheme: light;
+  --app-bg: #f5f7fb;
+  --app-surface: #ffffff;
+  --app-surface-muted: #eef2ff;
+  --app-text: #0f172a;
+  --app-muted: #64748b;
+  --app-border: #e2e8f0;
+  --app-accent: #3f51b5;
+}
+
+.container {
+  padding: 24px;
+}
+
+.theme-dark mat-card {
+  background: var(--app-surface) !important;
+  color: #ffffff !important;
+}
+
+.theme-dark .mat-mdc-card-title {
+  color: #ffffff !important;
+}
+
+.theme-dark .mat-mdc-card-content {
+  color: #ffffff !important;
+}
+
+.theme-dark table {
+  color: #ffffff !important;
+}
+
+.theme-dark th,
+.theme-dark .mat-mdc-header-cell {
+  color: #ffffff !important;
+  background: var(--app-surface) !important;
+}
+
+.theme-dark td,
+.theme-dark .mat-mdc-cell {
+  color: #ffffff !important;
+  background: var(--app-surface) !important;
+}
+
+.theme-dark .mat-mdc-table,
+.theme-dark mat-table {
+  background: var(--app-surface) !important;
+}
+
+.theme-dark .mat-mdc-table tbody tr,
+.theme-dark mat-table tbody tr {
+  border-bottom-color: #1f2a44 !important;
+}
+
+.theme-dark .mat-mdc-row,
+.theme-dark .mat-mdc-header-row {
+  background: var(--app-surface) !important;
+}
+
+.theme-dark .mdc-data-table__cell,
+.theme-dark .mdc-data-table__header-cell {
+  color: #ffffff !important;
+}
+
+.theme-dark .mat-mdc-table row,
+.theme-dark .mat-mdc-table tr {
+  background: var(--app-surface) !important;
+}
+
+.theme-dark .mdc-data-table {
+  background: var(--app-surface) !important;
+}
+
+.theme-dark .mdc-data-table__header-cell {
+  background: #1a2a3f !important;
+  color: #ffffff !important;
+  border-bottom-color: #2a3f5f !important;
+}
+
+.theme-dark td,
+.theme-dark .mat-mdc-cell {
+  color: #ffffff !important;
+}
+
+.theme-dark .page-heading,
+.theme-dark .page-title,
+.theme-dark .page-subtitle,
+.theme-dark h2,
+.theme-dark h3,
+.theme-dark p {
+  color: #ffffff !important;
+}
+
+.theme-dark .section-card .mat-mdc-card-title,
+.theme-dark .surface-card .mat-mdc-card-title {
+  color: #ffffff !important;
+}
+
+.theme-dark {
+  color: #ffffff !important;
+}
+
+.theme-dark * {
+  color: inherit;
+}
